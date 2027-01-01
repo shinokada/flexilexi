@@ -1,5 +1,5 @@
 <script>
-  import { Fuzzy, Fuse } from '$lib';
+  import { Fuzzy, Fuse } from '#lib';
   import { resolve } from '$app/paths';
   import { Heading, P, List, Li, Badge } from 'flowbite-svelte';
 

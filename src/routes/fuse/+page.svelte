@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Fuse } from '$lib';
+  import { Fuse } from '#lib';
   import type { FuseResult } from 'fuse.js';
 
   // Sample data

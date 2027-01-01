@@ -404,7 +404,7 @@ fs.writeFileSync(output, JSON.stringify(searchData, null, 2));
 
 ```svelte
 <script>
-  import searchData from '$lib/search-data.json';
+  import searchData from '#lib/search-data.json';
   import { Fuzzy } from 'flexilexi';
 </script>
 

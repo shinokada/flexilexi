@@ -1,8 +1,8 @@
 <script lang="ts">
   import data from '../data/japanese-data.json';
-  import { Fuzzy } from '$lib';
+  import { Fuzzy } from '#lib';
   import { Heading, P } from 'flowbite-svelte';
-  import type { DataItem } from '$lib';
+  import type { DataItem } from '#lib';
 
   function handleSelect(item: DataItem) {
     alert(`Selected: ${JSON.stringify(item, null, 2)}`);

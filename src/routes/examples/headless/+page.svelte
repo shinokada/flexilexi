@@ -1,6 +1,6 @@
 <script>
   import data from '../../data/japanese-data.json';
-  import { FuzzyHeadless } from '$lib';
+  import { FuzzyHeadless } from '#lib';
   import { Heading, P, Button } from 'flowbite-svelte';
 </script>
 

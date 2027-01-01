@@ -1,7 +1,7 @@
 <script lang="ts">
   import data from '../../data/japanese-data.json';
-  import { useFuzzySearch, ThresholdSlider, SearchInput, SearchResults } from '$lib';
-  import type { DataItem } from '$lib';
+  import { useFuzzySearch, ThresholdSlider, SearchInput, SearchResults } from '#lib';
+  import type { DataItem } from '#lib';
   import { Heading, P, Card, Badge } from 'flowbite-svelte';
 
   // Use the composable directly for maximum control
