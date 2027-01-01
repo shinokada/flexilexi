@@ -44,9 +44,9 @@
 
 <ul class="results-list {className}" role="list">
   {#each results as result (result.refIndex)}
-    {@const item = result.item}
-    {@const displayFields = fields.length > 0 ? fields : Object.keys(item)}
-    {@const isClickable = !!onSelect}
+    {const item = $derived(result.item)}
+    {const displayFields = $derived(fields.length > 0 ? fields : Object.keys(item))}
+    {const isClickable = $derived(!!onSelect)}
 
     {#if isClickable}
       <li class="result-item-wrapper">
@@ -57,7 +57,7 @@
         >
           <div class="result-content">
             {#each displayFields as field, index (field)}
-              {@const value = getDisplayValue(item, field)}
+              {const value = $derived(getDisplayValue(item, field))}
               {#if value}
                 <span class="field-value">{value}</span>
                 {#if index < displayFields.length - 1}
@@ -78,7 +78,7 @@
       <li class="result-item {itemClass}">
         <div class="result-content">
           {#each displayFields as field, index (field)}
-            {@const value = getDisplayValue(item, field)}
+            {const value = $derived(getDisplayValue(item, field))}
             {#if value}
               <span class="field-value">{value}</span>
               {#if index < displayFields.length - 1}

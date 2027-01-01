@@ -332,7 +332,7 @@
   {:else if resultsVisible && searchResults.length > 0}
     <ul id="fuse-search-results" class="fuse-search-results {resultsClass}" role="listbox">
       {#each searchResults as result, index (result.refIndex)}
-        {@const isSelected = index === selectedIndex}
+        {const isSelected = $derived(index === selectedIndex)}
         <li
           id="result-{index}"
           data-result-index={index}
@@ -353,7 +353,7 @@
         >
           <div class="fuse-result-content">
             {#each fields as field, fieldIndex (field)}
-              {@const highlightedValue = getHighlightedValue(result, field)}
+              {const highlightedValue = $derived(getHighlightedValue(result, field))}
               {#if highlightedValue}
                 <span class="fuse-result-field">
                   <!-- HTML is properly escaped in getHighlightedValue() via escapeHtml() -->

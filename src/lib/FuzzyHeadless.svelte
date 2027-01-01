@@ -133,7 +133,7 @@
       {#each fuzzySearch.results as result (result.refIndex)}
         <li class="fuzzy-result-item">
           {#each displayFields as field, index (field)}
-            {@const value = getDisplayValue(result.item, field)}
+            {const value = $derived(getDisplayValue(result.item, field))}
             {#if value}
               <span class="field-value">{value}</span>
               {#if index < displayFields.length - 1}
