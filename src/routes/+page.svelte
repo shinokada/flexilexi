@@ -250,7 +250,7 @@
           <Li>You want modern dropdown UI</Li>
         </List>
         <a
-          href={resolve('/fuse')}
+          href={resolve('fuse')}
           class="inline-block cursor-pointer rounded-lg border-0 bg-blue-500 px-6 py-3 font-semibold text-white no-underline transition-all duration-200 hover:bg-blue-600"
         >
           Fuse Demo →
