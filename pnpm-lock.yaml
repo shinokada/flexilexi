@@ -84,11 +84,11 @@ importers:
         specifier: ^0.3.1
         version: 0.3.1(svelte@5.64.0(@typescript-eslint/types@8.79.0))
       runes-meta-tags:
-        specifier: ^0.5.2
-        version: 0.5.2(svelte@5.64.0(@typescript-eslint/types@8.79.0))
+        specifier: ^0.6.0
+        version: 0.6.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))
       runes-webkit:
-        specifier: ^0.12.2
-        version: 0.12.2(@sveltejs/kit@2.70.4(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(tailwindcss@4.3.5)
+        specifier: ^0.13.0
+        version: 0.13.0(@sveltejs/kit@2.70.4(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(tailwindcss@4.3.5)
       super-sitemap:
         specifier: ^2.0.6
         version: 2.0.6
@@ -1647,16 +1647,16 @@ packages:
     peerDependencies:
       svelte: ^5.0.0
 
-  runes-meta-tags@0.5.2:
-    resolution: {integrity: sha512-3HSxfytj9rhnN089YJx9Pq9in0mTRCrxc+A8eGLVDbDcwlm9iOwxXWy38PSOOq5hO3R6464qrufJH4Qbv+6nng==}
+  runes-meta-tags@0.6.0:
+    resolution: {integrity: sha512-yWcB6+BOU6YApH8iiEkfqtc4fMDj109wSvC4XQHYKXSdDaaKDSEp89sEadJp2t4KXanbV35thzlX9Msp2jsbVg==}
     peerDependencies:
-      svelte: ^5.0.0
+      svelte: ^5.16.0
 
-  runes-webkit@0.12.2:
-    resolution: {integrity: sha512-JQnzxW22SKdO86PMgUXryqD1bRlf4dMCoEOZksW+0QEVWdp9JkGlcG2UKPGBZo4iysujr7xPnSEew2cmzLtGoQ==}
+  runes-webkit@0.13.0:
+    resolution: {integrity: sha512-2GR/kwvUzt+ppBzmssDZHZunZhUl/RIbtGeOqzMZZ2ziJIkafCJG5CS1aYvYk4B0Fw7W0dog8sLSz26EUDoxsw==}
     peerDependencies:
-      '@sveltejs/kit': ^2.5.5
-      svelte: ^5.0.0
+      '@sveltejs/kit': ^3.0.0
+      svelte: ^5.57.1
       tailwindcss: ^4.1.11
 
   sade@1.8.1:
@@ -1772,6 +1772,10 @@ packages:
         optional: true
       tailwindcss:
         optional: true
+
+  tailwind-variants@4.2.2:
+    resolution: {integrity: sha512-htKJIh52IZ6tc3KheKukFk0iWgCEbD4C9F5HjWAhAuDkOv/7kwPGyE6vyjtD+2InKmGiPRybk6DFT+NwJCs2AQ==}
+    engines: {node: '>=16.9.x', pnpm: '>=7.x'}
 
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
@@ -3408,11 +3412,11 @@ snapshots:
     dependencies:
       svelte: 5.64.0(@typescript-eslint/types@8.79.0)
 
-  runes-meta-tags@0.5.2(svelte@5.64.0(@typescript-eslint/types@8.79.0)):
+  runes-meta-tags@0.6.0(svelte@5.64.0(@typescript-eslint/types@8.79.0)):
     dependencies:
       svelte: 5.64.0(@typescript-eslint/types@8.79.0)
 
-  runes-webkit@0.12.2(@sveltejs/kit@2.70.4(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(tailwindcss@4.3.5):
+  runes-webkit@0.13.0(@sveltejs/kit@2.70.4(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(tailwindcss@4.3.5):
     dependencies:
       '@sveltejs/kit': 2.70.4(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.64.0(@typescript-eslint/types@8.79.0))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.64.0(@typescript-eslint/types@8.79.0))(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       clsx: 2.1.1
@@ -3420,7 +3424,7 @@ snapshots:
       svelte: 5.64.0(@typescript-eslint/types@8.79.0)
       svelte-rune-highlight: 0.12.1(svelte@5.64.0(@typescript-eslint/types@8.79.0))
       tailwind-merge: 3.7.3
-      tailwind-variants: 3.3.1(tailwind-merge@3.7.3)(tailwindcss@4.3.5)
+      tailwind-variants: 4.2.2
       tailwindcss: 4.3.5
 
   sade@1.8.1:
@@ -3534,6 +3538,8 @@ snapshots:
     optionalDependencies:
       tailwind-merge: 3.7.3
       tailwindcss: 4.3.5
+
+  tailwind-variants@4.2.2: {}
 
   tailwindcss@4.3.5: {}
 
