@@ -63,9 +63,13 @@
         <div class="space-y-2">
           {#each search.results as result, i (i)}
             <div
-              class="flex items-center justify-between rounded-lg border border-gray-200 p-4 transition-all hover:border-blue-300 hover:shadow-md"
-              class:ring-2={selectedItem?.japanese === result.item.japanese}
-              class:ring-blue-500={selectedItem?.japanese === result.item.japanese}
+              class={[
+                'flex items-center justify-between rounded-lg border border-gray-200 p-4 transition-all hover:border-blue-300 hover:shadow-md',
+                {
+                  'ring-2': selectedItem?.japanese === result.item.japanese,
+                  'ring-blue-500': selectedItem?.japanese === result.item.japanese
+                }
+              ]}
             >
               <button onclick={() => selectItem(result.item)} class="flex-1 text-left">
                 <div class="text-xl font-bold text-gray-900">{result.item.japanese}</div>
