@@ -119,10 +119,10 @@
   <div class="mb-16">
     <Heading tag="h2" class="mb-4 text-3xl font-semibold">Modular</Heading>
 
-    <P
-      >modular, flexible architecture lets you build search experiences exactly the way you want.
-      Choose your level of customization:</P
-    >
+    <P>
+      modular, flexible architecture lets you build search experiences exactly the way you want.
+      Choose your level of customization:
+    </P>
 
     <Heading tag="h4" class="mb-3 text-lg font-semibold">Headless Component</Heading>
 

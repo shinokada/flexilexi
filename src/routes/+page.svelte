@@ -138,16 +138,19 @@
         <tr>
           <th
             class="border-b border-gray-200 p-4 text-left font-semibold text-gray-800 dark:border-gray-600 dark:text-gray-100"
-            >Feature</th
           >
+            Feature
+          </th>
           <th
             class="border-b border-gray-200 p-4 text-left font-semibold text-gray-800 dark:border-gray-600 dark:text-gray-100"
-            >Fuzzy</th
           >
+            Fuzzy
+          </th>
           <th
             class="border-b border-gray-200 p-4 text-left font-semibold text-gray-800 dark:border-gray-600 dark:text-gray-100"
-            >Fuse</th
           >
+            Fuse
+          </th>
         </tr>
       </thead>
       <tbody>
@@ -231,8 +234,9 @@
         <a
           href={resolve('/')}
           class="inline-block cursor-pointer rounded-lg border-0 px-6 py-3 font-semibold text-gray-800 no-underline transition-all duration-200 hover:bg-gray-200 dark:text-gray-100 dark:hover:bg-gray-700"
-          >Fuzzy Demo →</a
         >
+          Fuzzy Demo →
+        </a>
       </article>
 
       <article class="rounded-2xl border-2 border-blue-500 p-8">
@@ -248,8 +252,9 @@
         <a
           href={resolve('/fuse')}
           class="inline-block cursor-pointer rounded-lg border-0 bg-blue-500 px-6 py-3 font-semibold text-white no-underline transition-all duration-200 hover:bg-blue-600"
-          >Fuse Demo →</a
         >
+          Fuse Demo →
+        </a>
       </article>
     </div>
   </section>

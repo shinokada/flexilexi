@@ -14,18 +14,18 @@
     <FooterLinkGroup
       class="mt-3 flex flex-wrap items-center px-4 text-sm text-gray-500 sm:mt-0 dark:text-gray-400"
     >
-      <FooterLink href="https://github.com/shinokada/flexilexi" target="_blank"
-        >Flexilexi: {version}</FooterLink
-      >
-      <FooterLink href="https://svelte-5-preview.vercel.app/docs/introduction" target="_blank"
-        >Svelte: {svelteVersion}</FooterLink
-      >
-      <FooterLink href="https://kit.svelte.dev/docs/introduction" target="_blank"
-        >SvelteKit: {svelteKitVersion}</FooterLink
-      >
-      <FooterLink href="https://github.com/krisk/fuse" target="_blank"
-        >Fuse: {fuseVersion}</FooterLink
-      >
+      <FooterLink href="https://github.com/shinokada/flexilexi" target="_blank">
+        Flexilexi: {version}
+      </FooterLink>
+      <FooterLink href="https://svelte-5-preview.vercel.app/docs/introduction" target="_blank">
+        Svelte: {svelteVersion}
+      </FooterLink>
+      <FooterLink href="https://kit.svelte.dev/docs/introduction" target="_blank">
+        SvelteKit: {svelteKitVersion}
+      </FooterLink>
+      <FooterLink href="https://github.com/krisk/fuse" target="_blank">
+        Fuse: {fuseVersion}
+      </FooterLink>
       <FooterLink href="https://vitejs.dev/" target="_blank">Vite: {viteVersion}</FooterLink>
     </FooterLinkGroup>
   </div>

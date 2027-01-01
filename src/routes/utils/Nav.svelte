@@ -29,8 +29,9 @@
   <NavBrand href="/">
     <span
       class="text-primary-600 dark:text-primary-500 self-center text-2xl font-semibold whitespace-nowrap lg:text-3xl"
-      >Flexilexi</span
     >
+      Flexilexi
+    </span>
   </NavBrand>
   <div class="flex justify-end md:order-2">
     <NavHamburger class="order-3" />
