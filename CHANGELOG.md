@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0
+
+### Minor Changes
+
+- - Requires Svelte ^5.56.0.
+  - Migrated components to declaration tags.
+
 ## 0.1.24
 
 ### Patch Changes
