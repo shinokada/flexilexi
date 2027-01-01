@@ -1,6 +1,6 @@
 {
   "name": "flexilexi",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "A library to facilitate dynamic and flexible searching within a dataset.",
   "main": "dist/index.js",
   "author": {
@@ -99,6 +99,10 @@
     "vite-plugin-devtools-json": "^1.1.2",
     "vitest": "^5.1.2"
   },
+  "imports": {
+    "#lib": "./src/lib/index.js",
+    "#lib/*": "./src/lib/*"
+  },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -129,9 +133,5 @@
       "svelte": "./dist/components/ThresholdSlider.svelte"
     },
     "./package.json": "./package.json"
-  },
-  "imports": {
-    "#lib": "./src/lib/index.js",
-    "#lib/*": "./src/lib/*"
   }
 }
